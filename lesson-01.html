@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>মিশরীয় আঞ্চলিক আরবি — Lesson 01</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, "Noto Sans Bengali", sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.7;
+}
+
+.header {
+    background: linear-gradient(135deg, #075e54, #128c7e);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.header .flag {
+    font-size: 45px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-top: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    color: #075e54;
+    margin-bottom: 15px;
+}
+
+.login {
+    text-align: center;
+}
+
+.login input {
+    width: 100%;
+    max-width: 400px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+.login button {
+    background: #075e54;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#error {
+    display: none;
+    color: red;
+    margin-top: 12px;
+}
+
+#course {
+    display: none;
+}
+
+.video-box {
+    margin-top: 15px;
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-box iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    padding: 14px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.video-btn {
+    background: #e62117;
+}
+
+.pdf-btn {
+    background: #d35400;
+}
+
+.book-btn {
+    background: #075e54;
+}
+
+.youtube-btn {
+    background: #e62117;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+}
+
+.facebook-btn {
+    background: #1877f2;
+}
+
+.lesson {
+    background: #f0f8f6;
+    border-left: 5px solid #128c7e;
+    padding: 17px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+.footer {
+    background: #075e54;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 20px 16px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .video-box iframe {
+        height: 230px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+    <div class="flag">🇪🇬 🇧🇩</div>
+
+    <h1>মিশরীয় আঞ্চলিক আরবি</h1>
+
+    <p>Lesson 01 — Course Demo</p>
+
+</header>
+
+
+<main class="container">
+
+
+<!-- =========================
+     PASSCODE
+========================= -->
+
+<section class="card login" id="login">
+
+    <h2>🔐 Course Access</h2>
+
+    <p>
+        এই Lesson দেখার জন্য Passcode লিখুন।
+    </p>
+
+    <input
+        type="password"
+        id="passcode"
+        placeholder="Passcode লিখুন"
+    >
+
+    <br>
+
+    <button onclick="checkPasscode()">
+        🔓 প্রবেশ করুন
+    </button>
+
+    <p id="error">
+        ❌ Passcode সঠিক নয়।
+    </p>
+
+</section>
+
+
+<!-- =========================
+     COURSE CONTENT
+========================= -->
+
+<section id="course">
+
+
+<!-- LESSON -->
+
+<section class="card">
+
+    <h2>📚 Lesson 01</h2>
+
+    <p>
+        আলহামদুলিল্লাহ। এই Lesson-এ মিশরীয়
+        আঞ্চলিক আরবির গুরুত্বপূর্ণ কথোপকথন শিখুন।
+    </p>
+
+</section>
+
+
+<!-- VIDEO -->
+
+<section class="card">
+
+    <h2>🎬 Video Class</h2>
+
+    <p>
+        নিচের ভিডিওটি দেখুন।
+    </p>
+
+    <div class="video-box">
+
+        <iframe
+            src="https://www.youtube.com/embed/s-cplGokzwU"
+            title="Egyptian Arabic Lesson 01"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <div class="buttons">
+
+        <a
+            class="btn video-btn"
+            href="https://youtu.be/s-cplGokzwU"
+            target="_blank"
+            rel="noopener">
+            ▶️ ভিডিও আলাদা করে দেখুন
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PDF -->
+
+<section class="card">
+
+    <h2>📖 Lesson PDF</h2>
+
+    <p>
+        এই Lesson-এর PDF পড়তে নিচের Button-এ ক্লিক করুন।
+    </p>
+
+    <div class="buttons">
+
+        <a
+            class="btn pdf-btn"
+            href="https://drive.google.com/file/d/1wlZ5AP1KyYbEocMnNVNhq8SbqOIihjNX/view?usp=drive_link"
+            target="_blank"
+            rel="noopener">
+            📖 PDF খুলুন
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- EXERCISE -->
+
+<section class="card">
+
+    <h2>📝 Lesson Exercise</h2>
+
+    <div class="lesson">
+
+        <strong>কাজ–১:</strong>
+
+        <p>
+            ভিডিওতে শেখানো বাক্যগুলো দেখে
+            নিজে নিজে বলার চেষ্টা করুন।
+        </p>
+
+    </div>
+
+    <div class="lesson">
+
+        <strong>কাজ–২:</strong>
+
+        <p>
+            নিজের নাম, দেশ এবং কোথায় থাকেন—
+            মিশরীয় আরবিতে বলুন।
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SECOND BOOK -->
+
+<section class="card">
+
+    <h2>📚 ২য় পর্বের বই</h2>
+
+    <p>
+        ১ম পর্ব সম্পন্ন করার পর ২য় পর্বের বই
+        পড়তে নিচের Button-এ ক্লিক করুন।
+    </p>
+
+    <div class="buttons">
+
+        <a
+            class="btn book-btn"
+            href="https://arabiclearnbyimran.github.io/Arabic-language-book/part-2.html"
+            target="_blank"
+            rel="noopener">
+            📖 ২য় বই পেতে এখানে ক্লিক করুন
+        </a>
+
+    </div>
+
+    <div class="lesson">
+
+        <strong>📌 গুরুত্বপূর্ণ:</strong>
+
+        <p>
+            ২য় পর্বের বইটি অনলাইনে দেখতে
+            উপরের Button-এ ক্লিক করুন।
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SOCIAL LINKS -->
+
+<section class="card">
+
+    <h2>🌐 আমাদের সাথে যুক্ত থাকুন</h2>
+
+    <div class="buttons">
+
+        <a
+            class="btn youtube-btn"
+            href="https://www.youtube.com/channel/UC6rCELkd5eLYjUJjgTwqFtQ"
+            target="_blank"
+            rel="noopener">
+            ▶️ YouTube Channel
+        </a>
+
+
+        <a
+            class="btn whatsapp-btn"
+            href="https://wa.me/8801723698954"
+            target="_blank"
+            rel="noopener">
+            📱 WhatsApp
+        </a>
+
+
+        <a
+            class="btn whatsapp-btn"
+            href="https://whatsapp.com/channel/0029VbDG2ImL2ATqrHec6U27"
+            target="_blank"
+            rel="noopener">
+            📢 WhatsApp Channel
+        </a>
+
+
+        <a
+            class="btn facebook-btn"
+            href="YOUR_FACEBOOK_LINK"
+            target="_blank"
+            rel="noopener">
+            📘 Facebook
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- COMPLETION -->
+
+<section class="card">
+
+    <h2>✅ Lesson সম্পন্ন করুন</h2>
+
+    <div class="lesson">
+
+        <strong>🎯 আজকের লক্ষ্য:</strong>
+
+        <p>
+            ভিডিও দেখুন, PDF পড়ুন এবং
+            Exercise সম্পন্ন করুন।
+        </p>
+
+    </div>
+
+</section>
+
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>🇪🇬 মিশরীয় আঞ্চলিক আরবি শিক্ষা 🇧🇩</p>
+
+    <p>বাংলাভাষীদের জন্য সহজ আরবি শিক্ষা</p>
+
+    <p>© Imran Azhary</p>
+
+</footer>
+
+
+<script>
+
+/* =====================================
+   🔐 PASSCODE
+===================================== */
+
+const CORRECT_PASSCODE = "ARABIC123";
+
+
+function checkPasscode() {
+
+    var password =
+        document.getElementById("passcode").value;
+
+    if (password === CORRECT_PASSCODE) {
+
+        document.getElementById("login").style.display = "none";
+
+        document.getElementById("course").style.display = "block";
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    } else {
+
+        document.getElementById("error").style.display = "block";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
